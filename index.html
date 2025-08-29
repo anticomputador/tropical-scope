@@ -1,0 +1,230 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; background-color: #ecf1f7}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; background-color: #ecf1f7; min-height: 16.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="pt-BR"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8"/&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1"/&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;Tropical Scope, simples&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>:root{ --ink:#0f172a; --muted:#475569; --rule:#e5e7eb }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>html, body{ background:#f6f7f9; color:var(--ink) }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body{ font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin:0 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.doc{ max-width: 860px; margin: 24px auto; padding: 16px }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.header{ text-align:center; margin-bottom: 12px }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.title{ font-size: 34px; font-weight: 800; line-height: 1.15; margin: 8px 0 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.subtitle{ color: var(--muted); font-size: 14px }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.meta{ color: var(--muted); font-size: 12px; margin-top: 4px }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.block{ background:#fff; border:1px solid var(--rule); border-radius: 14px; padding: 18px; margin: 14px 0 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.block h2{ font-size: 20px; font-weight: 800; margin: 4px 0 10px 0 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.block img{ max-width: 50%; height:auto; border-radius: 10px; margin: 6px auto 10px auto; object-fit: cover; display: block; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.rich p{ text-align: justify; text-justify: inter-word; line-height: 1.75; margin: 0 0 12px 0 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.cta{ background:#f8fafc; border:1px solid var(--rule); border-radius: 10px; padding: 12px; margin-top: 8px }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.controls{ display:flex; gap:10px; justify-content:center; margin: 14px 0 6px 0 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn{ padding: 10px 14px; border-radius: 10px; border:1px solid var(--rule); background:#fff; cursor:pointer; font-weight:600 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn.primary{ background:#111827; color:#fff; border-color:#111827 }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.kicker{ text-transform: uppercase; letter-spacing:.08em; color:#2563eb; font-weight:700; font-size:12px; margin-bottom:6px }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.page-break{ break-before: page }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media print{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>@page{ size: A4; margin: 14mm 12mm 16mm 12mm }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>body{ background:#fff }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.controls{ display:none }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.block{ box-shadow:none }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body class="p-4 sm:p-8 flex items-center justify-center min-h-screen"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div class="max-w-4xl mx-auto"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="text-center mt-12 space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h1 class="text-4xl sm:text-5xl font-extrabold text-gray-800"&gt;Tropical Scope&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h2 class="text-4xl sm:text-5xl font-extrabold text-gray-800"&gt;Built with Data. Powered by AI.&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h2 class="text-3xl sm:text-4xl font-extrabold text-gray-800"&gt;Guided by Human Insights.&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>Discover the insights that matter. Tropical Scope automates the research process, providing curated insights on Brazilian trends and opportunities.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Automation Buttons --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="main-buttons" class="flex justify-center mt-8 space-x-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button id="generateInsightsBtn" class="btn bg-blue-500 hover:bg-blue-600 text-white w-full sm:w-auto px-10 py-4 text-lg rounded-xl"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>Generate Insights</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button id="generateNewBtn" class="btn bg-gray-200 text-gray-700 hover:bg-gray-300 px-8 py-3 rounded-xl"&gt;Generate Specific Insights&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Specific Insights Buttons (hidden by default) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="specific-buttons" class="hidden justify-center items-center flex-wrap gap-4 mt-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-specific bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-xl" data-topic="Technology"&gt;Technology&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-specific bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-xl" data-topic="Politics"&gt;Politics&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-specific bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-xl" data-topic="Agriculture"&gt;Agriculture&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-specific bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-xl" data-topic="Economy"&gt;Economy&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-specific bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-xl" data-topic="Science"&gt;Science&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-specific bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-xl" data-topic="Education"&gt;Education&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Área de Status e Resultados --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="statusArea" class="mt-8 p-6 bg-blue-100 rounded-lg text-blue-800 hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h3 class="font-bold text-lg mb-2"&gt;Status:&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p id="statusText" class="flex items-center"&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Container for the report content, visible when generated --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="report-container" class="hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="doc" id="simplePreview"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;header class="header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="kicker"&gt;Brazil Market Brief&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div id="docTitle" class="title"&gt;Título entra aqui&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="subtitle"&gt;Built with data, powered by AI, guided by human insight&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div id="docDate" class="meta"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- os blocos aparecem aqui --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="blocks"&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="controls"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="btn primary" onclick="window.print()"&gt;Salvar como PDF&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Footer --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;footer class="text-center mt-12 text-sm text-gray-500"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;A Bossa Research Product&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;&lt;a href="http://www.bossaresearch.com" class="text-blue-500 hover:underline"&gt;bossaresearch.com&lt;/a&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// utilidades mínimas</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function esc(s){ return String(s||"").replaceAll("&amp;","&amp;amp;").replaceAll("&lt;","&amp;lt;").replaceAll("&gt;","&amp;gt;"); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function toParas(text){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return (text||"")</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.replace(/info@bossaresearch\.com/gi,"hello@bossaresearch.com")</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.split(/\n{1,}/).map(p=&gt;p.trim()).filter(Boolean)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.map(p=&gt;`&lt;p&gt;${esc(p)}&lt;/p&gt;`).join("");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// imagem opcional, se não vier no JSON, usamos uma sugestão simples por palavra chave</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function imageFor(title){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const t = (title||"").toLowerCase();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if(t.includes("rundown")) return "https://images.unsplash.com/photo-1542810634-71277d95ae51?q=80&amp;w=1600";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if(t.includes("trend")) return "https://images.unsplash.com/photo-1600132806282-e3a1d953a7b6?q=80&amp;w=1600";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if(t.includes("mean")) return "https://images.unsplash.com/photo-1600880292203-757bb62b2baf?q=80&amp;w=1600";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if(t.includes("partner")) return "https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?q=80&amp;w=1600";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return "https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&amp;w=1600";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// render simples, empilha blocos, título da seção, imagem opcional, texto</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderSimple(model){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// header</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('docTitle').textContent = model.title || "Brazil Market Brief";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('docDate').textContent = new Date().toLocaleDateString('en-US', { year:'numeric', month:'long', day:'2-digit' });</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const host = document.getElementById('blocks');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>host.innerHTML = "";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>(model.sections||[]).forEach((s, idx) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const isPartner = /partner/i.test(s.title);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const block = document.createElement('section');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>block.className = "block";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// título</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const kicker = idx===0 ? "This Week" : idx===1 ? "Trends" : idx===2 ? "Implications" : isPartner ? "Partner" : "Section";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>block.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="kicker"&gt;${kicker}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;h2&gt;${esc(s.title)}&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// imagem, se tiver s.image usa, senão sugere por palavra chave</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const imgUrl = s.image || imageFor(s.title);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if(imgUrl){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>const img = document.createElement('img');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>img.loading = "lazy";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>img.src = imgUrl;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>img.alt = s.title || "section image";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>block.appendChild(img);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// corpo justificado, com quebra entre parágrafos</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const body = document.createElement('div');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body.className = "rich";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body.innerHTML = toParas(s.body);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>block.appendChild(body);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// bloco de contato, só para a seção de parceiro</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if(isPartner){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>const cta = document.createElement('div');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>cta.className = "cta";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>cta.innerHTML = `&lt;strong&gt;Fale com a gente,&lt;/strong&gt; hello@bossaresearch.com`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>block.appendChild(cta);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>host.appendChild(block);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// quebra de página leve após cada bloco, opcional, ative se quiser páginas curtas</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// if(idx&gt;0 &amp;&amp; (idx%2===1)){ host.appendChild(Object.assign(document.createElement('div'),{className:'page-break'})) }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// demo para ver o layout, troque por newsletterContent no seu fluxo</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const demo = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>title: "Brazil’s Digital Leap, a gold rush with regulatory fences",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>sections: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ title: "This Week's Rundown", body: "Resumo compacto do que importa esta semana, crescimento forte em infraestrutura digital, TV 3,0 regulamentada, investimento em data centers, movimento de players globais, narrativa curta e direta, sem floreio" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ title: "Long-Term Trends vs. Short-Term Events", body: "Tendências estruturais seguem firmes, digitalização de consumo e de serviços, proteção comercial oscilante, maturação regulatória, explique em dois a três parágrafos, cite os vetores que realmente mexem no CAPEX e no risco" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ title: "What does this mean to you?", body: "Oportunidades, produtos inclusivos, infra-tech de saneamento e conectividade, ad-tech com TV 3,0, Riscos, tarifa e volatilidade, Ação, começar com pilotos, precificar fricção de importação, buscar parceiros locais" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ title: "Your Strategic Partner for Brazilian Market Insights", body: "Operar com edge de informação, mapear regulações, acompanhar risco de comércio, dimensionar demanda com dados públicos, falar com a gente em hello@bossaresearch.com" }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// renderSimple(demo);</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// --- Lógica da aplicação ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const generateInsightsBtn = document.getElementById('generateInsightsBtn');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const specificButtons = document.getElementById('specific-buttons');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const mainButtons = document.getElementById('main-buttons');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const reportContainer = document.getElementById('report-container');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>generateInsightsBtn.addEventListener('click', () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// Simular a geração de conteúdo e exibir a pré-visualização</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderSimple(demo); // Usando a demo para exemplo</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>mainButtons.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>reportContainer.classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById('generateNewBtn').addEventListener('click', () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>mainButtons.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>specificButtons.classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (reportContainer) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>reportContainer.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// Esta parte do código para gerar insights específicos ainda precisa de uma implementação completa da API</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// e das funções de busca por tópico</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.querySelectorAll('.btn-specific').forEach(button =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>button.addEventListener('click', (event) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>alert(`Você clicou em: ${event.target.textContent}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Aqui seria a lógica para gerar insights específicos</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
